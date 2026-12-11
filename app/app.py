@@ -299,7 +299,12 @@ def apply_chart_theme(fig, height=430):
 # 7. DASHBOARD HEADER
 # ============================================================
 
-st.markdown("""
+
+# =====================================
+# 7. DASHBOARD HEADER
+# =====================================
+
+st.html("""
 <div style="
     background: linear-gradient(120deg, #292323, #191414);
     padding: 28px;
@@ -307,8 +312,7 @@ st.markdown("""
     border-left: 5px solid #1DB954;
     margin-bottom: 25px;
 ">
-
-    <h1 style="margin:0; font-size:32px;">
+    <h1 style="margin:0; font-size:32px; color:#1DB954;">
         🎵 US Top 50 Music Analytics
     </h1>
 
@@ -325,9 +329,8 @@ st.markdown("""
     ">
         DATA ANALYTICS | 2024–2025
     </p>
-
 </div>
-""", unsafe_allow_html=True)
+""")
 
 
 # ============================================================
