@@ -1,0 +1,3 @@
+is_explicit,records,unique_songs,average_popularity,average_position
+False,14427,458,87.98114646149581,25.59853053302835
+True,13273,499,87.2950350335267,25.392902885557145
