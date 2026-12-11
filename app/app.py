@@ -299,11 +299,6 @@ def apply_chart_theme(fig, height=430):
 # 7. DASHBOARD HEADER
 # ============================================================
 
-
-# =====================================
-# 7. DASHBOARD HEADER
-# =====================================
-
 st.html("""
 <div style="
     background: linear-gradient(120deg, #292323, #191414);
@@ -312,7 +307,8 @@ st.html("""
     border-left: 5px solid #1DB954;
     margin-bottom: 25px;
 ">
-    <h1 style="margin:0; font-size:32px; color:#1DB954;">
+
+    <h1 style="margin:0; font-size:32px;">
         🎵 US Top 50 Music Analytics
     </h1>
 
@@ -329,6 +325,7 @@ st.html("""
     ">
         DATA ANALYTICS | 2024–2025
     </p>
+
 </div>
 """)
 
@@ -402,7 +399,7 @@ else:
 
 if st.sidebar.button(
     "Reset Filters",
-    use_container_width=True
+    width="stretch"
 ):
 
     for key in [
@@ -545,7 +542,7 @@ else:
 
     st.plotly_chart(
         apply_chart_theme(fig_artist, 480),
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -601,7 +598,7 @@ else:
 
         st.plotly_chart(
             apply_chart_theme(fig_songs, 480),
-            use_container_width=True
+            width="stretch"
         )
 
     else:
@@ -670,7 +667,7 @@ else:
 
             st.plotly_chart(
                 apply_chart_theme(fig_improvements, 480),
-                use_container_width=True
+                width="stretch"
             )
 
         else:
@@ -716,7 +713,7 @@ else:
 
             st.plotly_chart(
                 apply_chart_theme(fig_declines, 480),
-                use_container_width=True
+                width="stretch"
             )
 
         else:
@@ -765,7 +762,7 @@ else:
 
         st.plotly_chart(
             apply_chart_theme(fig_records),
-            use_container_width=True
+            width="stretch"
         )
 
     with monthly_col2:
@@ -790,7 +787,7 @@ else:
 
         st.plotly_chart(
             apply_chart_theme(fig_monthly_popularity),
-            use_container_width=True
+            width="stretch"
         )
 
     st.markdown("### Monthly Song Diversity")
@@ -816,7 +813,7 @@ else:
 
     st.plotly_chart(
         apply_chart_theme(fig_unique),
-        use_container_width=True
+        width="stretch"
     )
 
     fig_position = px.line(
@@ -839,7 +836,7 @@ else:
 
     st.plotly_chart(
         apply_chart_theme(fig_position, 380),
-        use_container_width=True
+        width="stretch"
     )
 
     st.caption(
@@ -887,7 +884,7 @@ else:
 
     st.plotly_chart(
         apply_chart_theme(fig_popularity, 500),
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -954,7 +951,7 @@ else:
 
         st.plotly_chart(
             apply_chart_theme(fig_trend, 450),
-            use_container_width=True
+            width="stretch"
         )
 
         st.caption(
@@ -1072,7 +1069,7 @@ else:
         data=csv_data,
         file_name="US_Top_50_Filtered_Analysis.csv",
         mime="text/csv",
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -1106,7 +1103,7 @@ with st.expander("View Dataset Information"):
 
     st.dataframe(
         filtered_df.head(100),
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -1116,7 +1113,7 @@ with st.expander("View Dataset Information"):
 
 st.divider()
 
-st.markdown("""
+st.html("""
 <div style="
     text-align:center;
     padding:22px;
@@ -1137,7 +1134,7 @@ st.markdown("""
     </p>
 
 </div>
-""", unsafe_allow_html=True)
+""")
 
 st.caption(
     "The anomalous 1 March 2025 snapshot was excluded "
